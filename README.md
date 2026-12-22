@@ -28,23 +28,6 @@ Reports and export PDF / CSV / Image summaries.
 
 All releases: [Releases page](../../releases)
 
-### Install steps
-
-1. Open the download link on your Android phone and save `ExpenseChat.apk`.
-2. When asked, allow your browser or file manager to **install unknown apps**
-   (Settings → Apps → Special access → Install unknown apps).
-3. Open the downloaded APK and tap **Install**.
-4. Launch **Expense Chat**. The Camera permission is requested only when you
-   open the scanner — gallery attach (📎) works without it.
-
-**Coming from an earlier debug build?** That build used a different package ID
-(`com.example.expensechat`) and signing key, so it cannot be upgraded in place.
-Open it, use **⋮ → Backup data**, then install this release and choose
-**⋮ → Import data** to bring your records and receipts across.
-
-**Updating later:** install a newer release over this one *without uninstalling*
-(same package + signing key). All existing records are kept.
-
 ---
 
 ## ✨ What you can do with Expense Chat
