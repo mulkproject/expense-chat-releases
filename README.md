@@ -19,12 +19,13 @@ Reports and export PDF / CSV / Image summaries.
 | | |
 |---|---|
 | **Latest APK** | [**ExpenseChat.apk**](../../releases/latest/download/ExpenseChat.apk) |
-| **Version** | 1.0.0 (versionCode 1) |
-| **Released** | 22 December 2026 |
-| **Size** | 55.7 MB (58,362,920 bytes) |
+| **Version** | 1.2.0 (versionCode 3) |
+| **Released** | 25 December 2026 |
+| **Size** | 55.7 MB |
 | **Requires** | Android 8.0 or newer (API 26+) · phones, portrait |
 | **Package** | `com.mulkproject.expensechat` |
-| **SHA-256** | `BC094733E8809587B35AF1367DDF499E5AE69134CDF12C7E6F183EDAD0EAFA82` |
+| **SHA-256** | `71C0EDB8EDA6E018EAFFFCD61E96D341C420BFC8E41CC9A77E58CFF2F6BBC1B3` |
+| **Update channel** | [expense-chat-updates releases](https://github.com/mulkproject/expense-chat-updates/releases/latest) — the target of the app's in-app 🔄 *Check for updates* button; future version copies are pushed there |
 
 All releases: [Releases page](../../releases)
 
