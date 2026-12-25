@@ -8,7 +8,7 @@ scanner — and an on-device agent reads it, extracts the details and files the
 record. Track spending on the Dashboard, set a monthly budget, review monthly
 Reports and export PDF / CSV / Image summaries.
 
-**No cloud. No accounts. No ads. No analytics. No `INTERNET` permission.**
+**No cloud. No accounts. No ads. No analytics. No tracking.**
 
 > This repository is for public **APK release downloads only**.
 
@@ -19,12 +19,12 @@ Reports and export PDF / CSV / Image summaries.
 | | |
 |---|---|
 | **Latest APK** | [**ExpenseChat.apk**](../../releases/latest/download/ExpenseChat.apk) |
-| **Version** | 1.2.0 (versionCode 3) |
+| **Version** | 1.3.0 (versionCode 4) |
 | **Released** | 25 December 2026 |
 | **Size** | 55.7 MB |
 | **Requires** | Android 8.0 or newer (API 26+) · phones, portrait |
 | **Package** | `com.mulkproject.expensechat` |
-| **SHA-256** | `71C0EDB8EDA6E018EAFFFCD61E96D341C420BFC8E41CC9A77E58CFF2F6BBC1B3` |
+| **SHA-256** | `0D14D70691DC9D6088572F0C0DE479A21006E8C936CDFE7A39C04E46543D3E59` |
 | **Update channel** | [expense-chat-updates releases](https://github.com/mulkproject/expense-chat-updates/releases/latest) — the target of the app's in-app 🔄 *Check for updates* button; future version copies are pushed there |
 
 All releases: [Releases page](../../releases)
@@ -144,15 +144,15 @@ All releases: [Releases page](../../releases)
 - Entirely offline and user-initiated — the file goes only where you put it.
 
 ### 🔒 Privacy by construction
-- The manifest declares **no `INTERNET` permission** and no
-  `ACCESS_NETWORK_STATE` — transitively added ones are force-removed with
-  `tools:node="remove"`, so the app *cannot* send data anywhere.
-- No accounts, no ads, no analytics, no tracking, no API keys.
-- The only permission is **CAMERA**, requested only when you open the scanner.
+- The **only** network use in the whole app is the user-initiated
+  **🔄 Check for updates** button (GitHub releases API + APK download).
+  No analytics, no telemetry, no ads, no tracking, no API keys — the app makes
+  no other connections, ever.
+- The only permissions are **INTERNET** (solely for the update check above)
+  and **CAMERA**, requested only when you open the scanner.
 - Receipt images are copied to app-private cache; records live in app-private
   Room/SQLite; preferences in private SharedPreferences.
-- Gemini Nano runs in Android's AICore system service; the app itself makes
-  no network calls.
+- Receipt photos never leave the phone — there is no upload feature.
 - **Upgrades keep your data** — the Room database uses additive migrations and
   the budget/preferences live in SharedPreferences; installing a newer APK
   over the old one (same package and signing key) preserves all records.
